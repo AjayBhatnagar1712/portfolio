@@ -16,4 +16,4 @@ Checked locally on 16 December 2026 with Chromium and Playwright, using the stat
 - No browser JavaScript errors or failed asset responses during the checks.
 - JavaScript syntax and Git whitespace checks passed.
 
-Deployment verification requires repository write access. The local SSH identity did not have access to the target portfolio repository, and HTTPS Git credentials were unavailable. No remote branch was changed during validation.
+The checks above cover the portfolio itself. GitHub Pages publication is verified separately against the deployed files and the Pages workflow result.
