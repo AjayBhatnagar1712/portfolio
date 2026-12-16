@@ -29,10 +29,12 @@ Only public marketing pages and public GitHub source are linked. Rental Desk’s
 
 The diagrams are explanatory illustrations, not app screenshots, benchmark results, or live status monitors. Historical product test counts are omitted because they refer to specific snapshots.
 
-## Presentation update
+## Presentation
 
-All eight projects have complete cards. The first five follow the résumé’s independent-product order: WashKrew, Rental Desk, TrustKeyper, DCAM Classes, and Guru Vandan. The additional Python projects follow: Resume Screening Agent, Document Research Assistant, and Gesture Glide. All cards are visible without filters.
+The first five entries are commercial-product case studies in the résumé’s order: WashKrew, Rental Desk, TrustKeyper, DCAM Classes, and Guru Vandan. They describe independent authorship, product scope, and engineering responsibilities. The owner explicitly described these as independently developed, revenue-generating products on 17 December 2026. No financial amounts or customer counts are inferred.
 
-The page describes the engineer and the work rather than advertising a target job level. It contains no SDE 1, availability, or opportunity-seeking copy. The main toolkit strip is Python, SQL, APIs, Docker, and AWS.
+The three Python applications follow in a separate section: Resume Screening Agent, Document Research Assistant, and Gesture Glide. All eight entries remain visible without filters.
 
-The portrait, contact links, experience dates, and downloadable PDF are retained. The page uses locally hosted Manrope typography and an original light/dark design.
+The site retains the earlier dark-green design, typography, and hero layout. Decorative product mockups and pastel tiles are not used. The page contains no job-level targeting or opportunity-seeking copy. Python, SQL, Docker, AWS, and APIs form the main toolkit strip.
+
+The supplied résumé PDF and existing public source/product links are retained.

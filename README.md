@@ -1,6 +1,6 @@
 # Ajay Bhatnagar — Software Engineer
 
-A software engineering portfolio with eight project cards, Python and backend work, professional experience, and a downloadable résumé.
+A software engineering portfolio led by five independently developed commercial products, followed by three Python applications, professional experience, and a downloadable résumé.
 
 **[View the portfolio](https://ajaybhatnagar1712.github.io/portfolio/)**
 
@@ -20,7 +20,7 @@ Open `http://localhost:4173`. The site also works as static files. All asset pat
 | ----------------------------------------- | ------------------------------------------------------------------------ |
 | `index.html`                              | Searchable content, project cards, experience, skills, and contact links |
 | `assets/css/portfolio.css`                | Responsive layout, reduced-motion support, and print styles              |
-| `assets/js/portfolio.js`                  | Mobile navigation, theme preference, linked notes, and email copy        |
+| `assets/js/portfolio.js`                  | Mobile navigation, linked notes, and email copy                          |
 | `assets/resume/Ajay_Bhatnagar_Resume.pdf` | Downloadable résumé                                                      |
 | `assets/img/me.jpg`                       | Profile photo                                                            |
 | `docs/CONTENT.md`                         | Content sources and maintenance notes                                    |
@@ -28,8 +28,9 @@ Open `http://localhost:4173`. The site also works as static files. All asset pat
 ## Update content
 
 - Edit project descriptions and skills directly in `index.html`.
-- All eight project cards are visible by default. The first five follow the supplied résumé: WashKrew, Rental Desk, TrustKeyper, DCAM Classes, and Guru Vandan.
-- Additional Python applications follow the product cards. Keep visual sequence numbers and the project count synchronized when changing the list.
+- Five commercial-product case-study cards follow the supplied résumé: WashKrew, Rental Desk, TrustKeyper, DCAM Classes, and Guru Vandan.
+- Three Python application cards follow the commercial products. All eight entries are visible without filters.
+- Product-specific layout rules live in `assets/css/products.css`; the original overall design is retained in `assets/css/portfolio.css`.
 - Replace the PDF at the existing path to keep download links stable.
 - The canonical URL, social metadata, and `sitemap.xml` should change together if the hosting URL changes.
 - Legacy template page URLs redirect to the relevant section of the portfolio.
@@ -42,7 +43,7 @@ When using branch-based publishing, set GitHub Pages to `main` / `/ (root)`. A p
 
 ## Accessibility
 
-Includes semantic landmarks, a skip link, native disclosure elements, announced copy results, a mobile menu with Escape handling, visible focus states, and reduced-motion styles. All eight project cards and navigation remain available without JavaScript. The theme follows the system preference until an explicit choice is saved locally.
+Includes semantic landmarks, a skip link, native disclosure elements, announced copy results, a mobile menu with Escape handling, visible focus states, and reduced-motion styles. All eight project cards and navigation remain available without JavaScript. The interface uses a consistent dark-green palette.
 
 ## Contact
 
@@ -50,8 +51,8 @@ Includes semantic landmarks, a skip link, native disclosure elements, announced 
 
 Legacy vendor and template assets retain their original license notices. The current homepage uses its own CSS and JavaScript.
 
-## Design and typography
+## Design
 
-An original editorial layout with a portrait-led introduction, consistent project cards, generous spacing, and light/dark themes. Navigation and information hierarchy were informed by [Brittany Chiang’s portfolio](https://brittanychiang.com/); no source code, copy, or design assets were reused.
+The original dark-green layout is retained. Commercial products use restrained case-study cards describing product scope, engineering responsibilities, and independent development. The Python applications have their own section below.
 
-Manrope is hosted locally under the [SIL Open Font License](assets/fonts/OFL-Manrope.txt). Its source is the [Google Fonts Manrope directory](https://github.com/google/fonts/tree/main/ofl/manrope).
+The website uses system fonts and has no external font dependency. Commercial positioning and independent authorship follow the owner’s description of the products. No revenue amounts or customer counts are published.

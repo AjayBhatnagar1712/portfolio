@@ -1,6 +1,6 @@
 "use strict";
 
-// Content stays readable when JavaScript is unavailable.
+// All content is readable without JavaScript. Only interactive controls need it.
 document.documentElement.classList.add("js-enabled");
 const menuButton = document.querySelector(".menu-toggle");
 const navigation = document.querySelector("#navigation");
@@ -29,49 +29,7 @@ if (menuButton && navigation) {
   });
 }
 
-const themeButton = document.querySelector(".theme-toggle");
-if (themeButton) {
-  const updateThemeControl = () => {
-    const dark = document.documentElement.dataset.theme === "dark";
-    const label = `Switch to ${dark ? "light" : "dark"} theme`;
-    themeButton.setAttribute("aria-label", label);
-    themeButton.title = label;
-    themeButton.querySelector("span").textContent = dark ? "☀" : "◐";
-    document.querySelector('meta[name="theme-color"]').content = dark
-      ? "#131611"
-      : "#f6f6f1";
-  };
-  themeButton.hidden = false;
-  updateThemeControl();
-  themeButton.addEventListener("click", () => {
-    const theme =
-      document.documentElement.dataset.theme === "dark" ? "light" : "dark";
-    document.documentElement.dataset.theme = theme;
-    try {
-      localStorage.setItem("portfolio-theme", theme);
-    } catch {
-      /* Theme still works for this visit. */
-    }
-    updateThemeControl();
-  });
-  window
-    .matchMedia("(prefers-color-scheme: dark)")
-    .addEventListener("change", (event) => {
-      let saved;
-      try {
-        saved = localStorage.getItem("portfolio-theme");
-      } catch {
-        return;
-      }
-      if (!saved) {
-        document.documentElement.dataset.theme = event.matches
-          ? "dark"
-          : "light";
-        updateThemeControl();
-      }
-    });
-}
-
+// Open linked engineering notes before the browser scrolls to the anchor.
 const openLinkedNote = () => {
   const hash = window.location.hash;
   if (!hash.endsWith("-notes")) return;
@@ -99,11 +57,11 @@ if (copyButton && navigator.clipboard && window.isSecureContext) {
       copyButton.textContent = "Copied!";
       copyStatus.textContent = "Email address copied to clipboard.";
       copyTimer = setTimeout(() => {
-        copyButton.textContent = "Copy email";
+        copyButton.textContent = "Copy";
       }, 2500);
     } catch {
       copyStatus.textContent =
-        "Could not copy. Select the email address or use the email link.";
+        "Could not copy. Select the email address or use the Email me link.";
     }
   });
 }
