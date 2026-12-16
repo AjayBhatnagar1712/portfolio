@@ -1,6 +1,6 @@
 # Portfolio content notes
 
-Reviewed 16 December 2026 against the supplied `Ajay_Bhatnagar_Final_Resume.pdf`, public GitHub source, and local product code. This is a maintenance reference, not page copy.
+Reviewed 17 December 2026 against the supplied `Ajay_Bhatnagar_Final_Resume.pdf`, public GitHub source, and local product code. This is a maintenance reference, not page copy.
 
 ## Experience and profile
 
@@ -28,3 +28,11 @@ The resume screener’s README describes a different vector stack from its actua
 Only public marketing pages and public GitHub source are linked. Rental Desk’s authenticated staging workspace is not used as a public demo. No credentials, customer records, private operational URLs, or internal project source are copied into this portfolio.
 
 The diagrams are explanatory illustrations, not app screenshots, benchmark results, or live status monitors. Historical product test counts are omitted because they refer to specific snapshots.
+
+## Presentation update
+
+All eight projects have complete cards. The first five follow the résumé’s independent-product order: WashKrew, Rental Desk, TrustKeyper, DCAM Classes, and Guru Vandan. The additional Python projects follow: Resume Screening Agent, Document Research Assistant, and Gesture Glide. All cards are visible without filters.
+
+The page describes the engineer and the work rather than advertising a target job level. It contains no SDE 1, availability, or opportunity-seeking copy. The main toolkit strip is Python, SQL, APIs, Docker, and AWS.
+
+The portrait, contact links, experience dates, and downloadable PDF are retained. The page uses locally hosted Manrope typography and an original light/dark design.
