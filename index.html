@@ -1,184 +1,1032 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Ajay Bhatnagar | Portfolio</title>
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
-  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
-  <style>
-    body {
-      background-color: #000;
-      color: #fff;
-      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-      scroll-behavior: smooth;
-    }
-    nav { background: #111; }
-    nav a { color: #fff !important; }
-    .hero { text-align: center; padding: 100px 20px; }
-    .hero img {
-      width: 180px; height: 180px; object-fit: cover;
-      border-radius: 50%; border: 3px solid #00aaff; margin-bottom: 20px;
-    }
-    h1, h2, h3, h4 { color: #00aaff; }
-    .btn-custom {
-      background-color: #00aaff; color: #fff; border: none; transition: 0.3s;
-    }
-    .btn-custom:hover { background-color: #0088cc; }
-    section { padding: 60px 20px; }
-    .fade-in { opacity: 0; transform: translateY(20px);
-      transition: opacity 0.8s ease, transform 0.8s ease; }
-    .fade-in.visible { opacity: 1; transform: translateY(0); }
-    footer { background: #111; padding: 20px; text-align: center; }
-    a { text-decoration: none; }
-  </style>
-</head>
-
-<body>
-
-  <!-- Navbar -->
-  <nav class="navbar navbar-expand-lg fixed-top">
-    <div class="container">
-      <a class="navbar-brand fw-bold text-white" href="#">Ajay Bhatnagar</a>
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
-        <span class="navbar-toggler-icon text-white"></span>
-      </button>
-      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
-        <ul class="navbar-nav">
-          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
-          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
-          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
-          <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
-          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
-        </ul>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#131713" />
+    <title>Ajay Bhatnagar | Software Engineer · Python &amp; Backend</title>
+    <meta
+      name="description"
+      content="Ajay Bhatnagar, software engineer focused on Python, backend systems, and reliable products. Explore Python services, AI applications, product case studies, and engineering experience."
+    />
+    <link
+      rel="canonical"
+      href="https://ajaybhatnagar1712.github.io/portfolio/"
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Ajay Bhatnagar | Software Engineer" />
+    <meta
+      property="og:description"
+      content="Python, backend systems, and the details that make software reliable. Explore my work and experience."
+    />
+    <meta
+      property="og:url"
+      content="https://ajaybhatnagar1712.github.io/portfolio/"
+    />
+    <meta
+      property="og:image"
+      content="https://ajaybhatnagar1712.github.io/portfolio/assets/img/me.jpg"
+    />
+    <meta property="og:image:alt" content="Ajay Bhatnagar" />
+    <meta name="twitter:card" content="summary" />
+    <link rel="icon" type="image/svg+xml" href="assets/img/monogram.svg" />
+    <link rel="stylesheet" href="assets/css/portfolio.css" />
+    <script src="assets/js/portfolio.js" defer></script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Ajay Bhatnagar",
+        "jobTitle": "Software Engineer",
+        "url": "https://ajaybhatnagar1712.github.io/portfolio/",
+        "image": "https://ajaybhatnagar1712.github.io/portfolio/assets/img/me.jpg",
+        "email": "mailto:ajaybhatnagar1712@gmail.com",
+        "sameAs": [
+          "https://github.com/AjayBhatnagar1712",
+          "https://www.linkedin.com/in/ajay-bhatnagar-a17058257",
+          "https://leetcode.com/u/m8WpJg0cYj/"
+        ],
+        "knowsAbout": [
+          "Python",
+          "Backend engineering",
+          "SQL",
+          "Computer vision",
+          "Software testing"
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="nav-wrap container">
+        <a class="wordmark" href="#home" aria-label="Ajay Bhatnagar, home"
+          >ab<span class="accent">.</span
+          ><span class="wordmark-name">AJAY BHATNAGAR</span></a
+        >
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="navigation"
+        >
+          Menu <span aria-hidden="true">+</span>
+        </button>
+        <nav id="navigation" aria-label="Main navigation">
+          <a href="#projects">Work</a><a href="#experience">Experience</a
+          ><a href="#about">About</a
+          ><a class="nav-contact" href="#contact"
+            >Let’s talk <span aria-hidden="true">↗</span></a
+          >
+        </nav>
       </div>
-    </div>
-  </nav>
+    </header>
+    <main id="main">
+      <section class="hero container" id="home" aria-labelledby="hero-title">
+        <div class="hero-topline">
+          <p class="eyebrow">
+            <span class="status-dot" aria-hidden="true"></span> SOFTWARE
+            ENGINEER · PYTHON &amp; BACKEND
+          </p>
+          <span class="edition mono">PORTFOLIO / 2026</span>
+        </div>
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <h1 id="hero-title">
+              Thoughtful code.<br /><span>Reliable systems.</span>
+            </h1>
+            <p class="hero-intro">
+              Hi, I’m <strong>Ajay Bhatnagar.</strong> I build software from the
+              API to the user experience, with a focus on Python, backend
+              engineering, and getting the details right.
+            </p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#projects"
+                >Explore my work <span aria-hidden="true">↘</span></a
+              ><a
+                class="button button-secondary"
+                href="assets/resume/Ajay_Bhatnagar_Resume.pdf"
+                download="Ajay_Bhatnagar_Resume.pdf"
+                >Download résumé <span aria-hidden="true">↓</span></a
+              >
+            </div>
+            <div class="hero-context">
+              <span class="mini-line" aria-hidden="true"></span>
+              <p>
+                Project Engineer at <strong>Wipro</strong><br /><span
+                  >Building products. Testing the edge cases.</span
+                >
+              </p>
+            </div>
+          </div>
+          <div
+            class="hero-art"
+            aria-label="Engineering focus: Python services, data integrity, and reliable products"
+          >
+            <div class="art-grid" aria-hidden="true"></div>
+            <div class="art-top mono">
+              <span>THE WAY I BUILD</span><span>01 / 03</span>
+            </div>
+            <div class="system-node">
+              <span class="node-icon" aria-hidden="true">{ }</span>
+              <div>
+                <small class="mono">01 / LOGIC</small
+                ><strong>Python services</strong
+                ><span>Clear inputs. Predictable outputs.</span>
+              </div>
+              <span class="node-status" aria-hidden="true"></span>
+            </div>
+            <div class="system-connector" aria-hidden="true">
+              <span></span><i></i>
+            </div>
+            <div class="system-node">
+              <span class="node-icon" aria-hidden="true">≋</span>
+              <div>
+                <small class="mono">02 / DATA</small
+                ><strong>Integrity by design</strong
+                ><span>Transactions. Idempotency. Recovery.</span>
+              </div>
+              <span class="node-status" aria-hidden="true"></span>
+            </div>
+            <div class="system-connector" aria-hidden="true">
+              <span></span><i></i>
+            </div>
+            <div class="system-node">
+              <span class="node-icon" aria-hidden="true">✓</span>
+              <div>
+                <small class="mono">03 / DELIVERY</small
+                ><strong>Confidence to ship</strong
+                ><span>Automation. Containers. Cloud.</span>
+              </div>
+              <span class="node-status" aria-hidden="true"></span>
+            </div>
+            <div class="art-bottom mono">
+              <span
+                ><span class="status-dot" aria-hidden="true"></span> BUILT WITH
+                INTENTION</span
+              ><span>↗</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-footer">
+          <p>FROM IDEA TO IMPLEMENTATION</p>
+          <div class="hero-stack mono">
+            <span>PYTHON</span><span>SQL</span><span>DOCKER</span
+            ><span>AWS</span><span>OPENCV</span>
+          </div>
+          <a href="#projects" aria-label="Scroll to selected work"
+            >SCROLL TO EXPLORE <span aria-hidden="true">↓</span></a
+          >
+        </div>
+      </section>
 
-  <!-- Hero Section -->
-  <section class="hero" id="home">
-    <img src="assets/img/me.jpg" alt="Ajay Bhatnagar">
-    <h1 class="fw-bold">Ajay Bhatnagar</h1>
-    <h3>Data Scientist & ML Engineer</h3>
-    <a href="assets/resume/Ajay_Bhatnagar_Resume.pdf" class="btn btn-custom mt-3" download>📄 Download Resume</a>
-  </section>
+      <section
+        class="section container"
+        id="projects"
+        aria-labelledby="projects-title"
+      >
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow section-index">01 / SELECTED WORK</p>
+            <h2 id="projects-title">
+              Built to solve<br /><span class="muted">real problems.</span>
+            </h2>
+          </div>
+          <p class="section-description">
+            From a private Python image service to payment recovery and document
+            search. A selection of what I’ve built, and the engineering behind
+            it.
+          </p>
+        </div>
+        <div class="project-toolbar">
+          <div
+            class="project-filters"
+            role="group"
+            aria-label="Filter projects"
+            hidden
+          >
+            <button
+              class="filter-button is-active"
+              type="button"
+              data-filter="all"
+              aria-pressed="true"
+            >
+              All work <span>6</span></button
+            ><button
+              class="filter-button"
+              type="button"
+              data-filter="python"
+              aria-pressed="false"
+            >
+              Python &amp; AI <span>4</span></button
+            ><button
+              class="filter-button"
+              type="button"
+              data-filter="product"
+              aria-pressed="false"
+            >
+              Product systems <span>3</span>
+            </button>
+          </div>
+          <a
+            class="text-link github-all"
+            href="https://github.com/AjayBhatnagar1712"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Explore GitHub <span aria-hidden="true">↗</span></a
+          >
+        </div>
+        <p
+          id="filter-status"
+          class="sr-only"
+          role="status"
+          aria-live="polite"
+        ></p>
+        <div class="projects-grid">
+          <article
+            class="project-card"
+            data-category="python product"
+            id="washkrew"
+          >
+            <div class="project-visual wash-visual" aria-hidden="true">
+              <div class="visual-label mono">
+                <span>PYTHON × PRODUCT ENGINEERING</span><span>01</span>
+              </div>
+              <div class="wash-diagram">
+                <div class="diagram-apps">
+                  <span>CUSTOMER</span><span>CAPTAIN</span>
+                </div>
+                <div class="diagram-trunk"></div>
+                <div class="diagram-core">
+                  <span class="mono">WashKrew</span
+                  ><strong>Booking → Payment → Fulfillment</strong>
+                </div>
+                <div class="diagram-trunk"></div>
+                <div class="diagram-python">
+                  <span class="python-mark">py</span>
+                  <div>
+                    <strong>Private photo checks</strong
+                    ><small>Python · OpenCV · Cloud Run</small>
+                  </div>
+                  <span>↗</span>
+                </div>
+              </div>
+              <div class="visual-bottom mono">
+                <span>ATOMIC RESERVATIONS</span><span>VERIFIED WEBHOOKS</span>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-kicker mono">
+                <span>01 / SERVICE PLATFORM</span
+                ><span class="project-type">Python + product</span>
+              </div>
+              <h3>WashKrew</h3>
+              <p>
+                Two mobile apps and an operations portal connecting vehicle-wash
+                bookings, Captain assignments, payments, and field evidence.
+              </p>
+              <ul class="project-points">
+                <li>
+                  Built a private Python/OpenCV image-check service,
+                  containerized for IAM-protected Cloud Run.
+                </li>
+                <li>
+                  Used atomic capacity reservations and idempotent settlement to
+                  handle competing claims and payment retries.
+                </li>
+              </ul>
+              <div class="tags">
+                <span>Python</span><span>OpenCV</span><span>Docker</span
+                ><span>Cloud Run</span><span>Transactions</span>
+              </div>
+              <div class="project-links">
+                <a
+                  href="https://washkrew.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >Visit product <span aria-hidden="true">↗</span></a
+                ><a href="#washkrew-notes"
+                  >Engineering notes <span aria-hidden="true">↓</span></a
+                >
+              </div>
+            </div>
+          </article>
+          <article class="project-card" data-category="python">
+            <div class="project-visual document-visual" aria-hidden="true">
+              <div class="visual-label mono">
+                <span>RETRIEVAL / NLP</span><span>02</span>
+              </div>
+              <div class="document-demo">
+                <div class="doc-sheet">
+                  <span></span><span></span><span></span><span></span>
+                </div>
+                <span class="flow-arrow">→</span>
+                <div class="embedding-grid">
+                  <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i
+                  ><i></i><i></i><i></i>
+                </div>
+                <span class="flow-arrow">→</span>
+                <div class="answer-block">
+                  <span class="mono">ANSWER</span>
+                  <p>With a source<br />you can trace.</p>
+                  <small>document · page · chunk</small>
+                </div>
+              </div>
+              <div class="visual-bottom mono">
+                <span>EXTRACT → EMBED → RETRIEVE</span><span>⌕</span>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-kicker mono">
+                <span>02 / DOCUMENT INTELLIGENCE</span
+                ><span class="project-type">Python</span>
+              </div>
+              <h3>Document Research Assistant</h3>
+              <p>
+                A Python application for exploring PDFs and scanned documents
+                with semantic search and source-linked answers.
+              </p>
+              <ul class="project-points">
+                <li>
+                  Connected text/OCR extraction, document chunking, embeddings,
+                  and ChromaDB retrieval.
+                </li>
+                <li>
+                  Added theme summaries and source metadata so users can inspect
+                  the retrieved evidence.
+                </li>
+              </ul>
+              <div class="tags">
+                <span>Python</span><span>Streamlit</span><span>ChromaDB</span
+                ><span>Transformers</span>
+              </div>
+              <div class="project-links">
+                <a
+                  href="https://github.com/AjayBhatnagar1712/wasserstoff"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >View source <span aria-hidden="true">↗</span></a
+                >
+              </div>
+            </div>
+          </article>
+          <article class="project-card" data-category="python">
+            <div class="project-visual resume-visual" aria-hidden="true">
+              <div class="visual-label mono">
+                <span>SEMANTIC MATCHING</span><span>03</span>
+              </div>
+              <div class="ranking-demo">
+                <div class="ranking-label mono">
+                  JOB DESCRIPTION <span>→</span> TOP MATCHES
+                </div>
+                <div class="rank-row">
+                  <b>01</b><span class="rank-bar"></span><span>RESUME A</span>
+                </div>
+                <div class="rank-row">
+                  <b>02</b><span class="rank-bar"></span><span>RESUME B</span>
+                </div>
+                <div class="rank-row">
+                  <b>03</b><span class="rank-bar"></span><span>RESUME C</span>
+                </div>
+              </div>
+              <div class="visual-bottom mono">
+                <span>EMBEDDINGS + SOURCE DEDUPLICATION</span><span>↗</span>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-kicker mono">
+                <span>03 / SEARCH &amp; RANKING</span
+                ><span class="project-type">Python</span>
+              </div>
+              <h3>Resume Screening Agent</h3>
+              <p>
+                Semantic resume matching that turns a job description into a
+                ranked shortlist with concise candidate summaries.
+              </p>
+              <ul class="project-points">
+                <li>
+                  Built PDF ingestion and FAISS similarity search using Hugging
+                  Face embeddings and LangChain.
+                </li>
+                <li>
+                  Deduplicated results by source resume and cached embeddings
+                  and summaries in Streamlit.
+                </li>
+              </ul>
+              <div class="tags">
+                <span>Python</span><span>FAISS</span><span>LangChain</span
+                ><span>Hugging Face</span>
+              </div>
+              <div class="project-links">
+                <a
+                  href="https://github.com/AjayBhatnagar1712/onelogica-resume-screening-agent"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >View source <span aria-hidden="true">↗</span></a
+                >
+              </div>
+            </div>
+          </article>
+          <article class="project-card" data-category="product">
+            <div class="project-visual rental-visual" aria-hidden="true">
+              <div class="visual-label mono">
+                <span>INGESTION / DATA INTEGRITY</span><span>04</span>
+              </div>
+              <div class="rental-diagram">
+                <div class="source-nodes">
+                  <span>LISTINGS</span><span>FEEDS</span><span>BROWSER</span>
+                </div>
+                <div class="rental-pipeline">
+                  <span>Normalize</span><b>→</b><span>Deduplicate</span><b>→</b
+                  ><span>Match</span>
+                </div>
+                <div class="receipt">
+                  <span>✓</span>
+                  <div>
+                    <strong>One identity. One write.</strong
+                    ><small
+                      >Transactional receipts + retry-safe ingestion</small
+                    >
+                  </div>
+                </div>
+              </div>
+              <div class="visual-bottom mono">
+                <span>CHECKPOINTED COLLECTION</span><span>SHA-256</span>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-kicker mono">
+                <span>04 / RENTAL OPERATIONS</span
+                ><span class="project-type">Product</span>
+              </div>
+              <h3>Rental Desk</h3>
+              <p>
+                A rental CRM that brings listing sources, tenant-property
+                matching, call notes, and team review into one workflow.
+              </p>
+              <ul class="project-points">
+                <li>
+                  Designed transactional identities, receipts, and leases to
+                  prevent duplicate writes on request replay.
+                </li>
+                <li>
+                  Built resumable collection with checkpoints, bounded batches,
+                  and recovery after interruptions.
+                </li>
+              </ul>
+              <div class="tags">
+                <span>Data pipelines</span><span>SHA-256</span
+                ><span>Firestore</span><span>Web Workers</span>
+              </div>
+              <div class="project-links">
+                <a href="#rental-notes"
+                  >Engineering notes <span aria-hidden="true">↓</span></a
+                >
+              </div>
+            </div>
+          </article>
+          <article class="project-card" data-category="product">
+            <div class="project-visual trust-visual" aria-hidden="true">
+              <div class="visual-label mono">
+                <span>AUTHORIZATION / STATE</span><span>05</span>
+              </div>
+              <div class="trust-diagram">
+                <div class="trust-seal">TK<span>VERIFIED WORKFLOWS</span></div>
+                <div class="trust-steps">
+                  <span><i>✓</i> Verify identity</span
+                  ><span><i>✓</i> Bind document revision</span
+                  ><span><i>✓</i> Commit transaction</span>
+                </div>
+              </div>
+              <div class="visual-bottom mono">
+                <span>4 ROLES · ONE SHARED WORKFLOW</span><span>HMAC</span>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-kicker mono">
+                <span>05 / TENANCY PLATFORM</span
+                ><span class="project-type">Product</span>
+              </div>
+              <h3>TrustKeyper</h3>
+              <p>
+                Tenancy workflows connecting owners, tenants, brokers, and
+                admins, with identity and document integrity at the core.
+              </p>
+              <ul class="project-points">
+                <li>
+                  Implemented HMAC-protected OTP challenges with transactional,
+                  single-use consumption.
+                </li>
+                <li>
+                  Bound immutable document snapshots to revisions and protected
+                  fund reservations with transactions.
+                </li>
+              </ul>
+              <div class="tags">
+                <span>API design</span><span>HMAC-SHA256</span
+                ><span>Access control</span><span>Firestore</span>
+              </div>
+              <div class="project-links">
+                <a
+                  href="https://trustkeyper.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >Visit product <span aria-hidden="true">↗</span></a
+                >
+              </div>
+            </div>
+          </article>
+          <article class="project-card" data-category="python">
+            <div class="project-visual gesture-visual" aria-hidden="true">
+              <div class="visual-label mono">
+                <span>COMPUTER VISION / AUTOMATION</span><span>06</span>
+              </div>
+              <svg class="gesture-map" viewBox="0 0 400 150" fill="none">
+                <g stroke="currentColor" stroke-width="1.5">
+                  <path
+                    d="M161 132 143 95 123 74 126 64 136 64 155 80 148 25 154 18 161 24 173 72 174 10 180 5 187 12 190 72 199 20 206 16 212 22 207 79 222 44 230 42 234 50 220 105 205 132Z"
+                  />
+                  <path
+                    d="m155 80 20 14 30-3M173 72l2 22M190 72l-4 21M207 79l-2 12M175 94l8 38"
+                  />
+                  <path
+                    d="M271 59h67v55h-67zM298 114v12m-17 0h34M235 83h30"
+                    stroke-dasharray="3 4"
+                  />
+                </g>
+                <g fill="currentColor">
+                  <circle cx="161" cy="132" r="3" />
+                  <circle cx="143" cy="95" r="3" />
+                  <circle cx="155" cy="80" r="3" />
+                  <circle cx="173" cy="72" r="3" />
+                  <circle cx="190" cy="72" r="3" />
+                  <circle cx="207" cy="79" r="3" />
+                  <circle cx="175" cy="94" r="3" />
+                  <circle cx="186" cy="93" r="3" />
+                  <circle cx="205" cy="91" r="3" />
+                  <circle cx="154" cy="18" r="3" />
+                  <circle cx="180" cy="5" r="3" />
+                  <circle cx="206" cy="16" r="3" />
+                  <circle cx="230" cy="42" r="3" />
+                  <circle cx="126" cy="64" r="3" />
+                </g>
+                <path d="m295 76 14 10-7 2-3 8-4-20Z" fill="currentColor" />
+                <g stroke="currentColor" opacity=".3">
+                  <path
+                    d="M100 15H85v20m155-20h15v20M85 115v20h15m140 0h15v-20"
+                  />
+                </g>
+              </svg>
+              <div class="visual-bottom mono">
+                <span>CAMERA → LANDMARKS → ACTION</span><span>21 POINTS</span>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-kicker mono">
+                <span>06 / HUMAN–COMPUTER INTERACTION</span
+                ><span class="project-type">Python</span>
+              </div>
+              <h3>Gesture Glide</h3>
+              <p>
+                Camera-based interaction tools that turn hand gestures and eye
+                movements into desktop and presentation controls.
+              </p>
+              <ul class="project-points">
+                <li>
+                  Mapped tracked landmarks to cursor movement, clicks, volume,
+                  and brightness controls.
+                </li>
+                <li>
+                  Built separate Python modules for the virtual mouse, eye
+                  tracking, and slide navigation.
+                </li>
+              </ul>
+              <div class="tags">
+                <span>Python</span><span>OpenCV</span><span>MediaPipe</span
+                ><span>PyAutoGUI</span>
+              </div>
+              <div class="project-links">
+                <a
+                  href="https://github.com/AjayBhatnagar1712/Gestures-Glide"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >View source <span aria-hidden="true">↗</span></a
+                >
+              </div>
+            </div>
+          </article>
+        </div>
+        <div class="more-work">
+          <p>
+            <span class="mono">ALSO BUILT</span> <strong>Guru Vandan</strong> —
+            bilingual routines, background audio, and local/cloud activity
+            reconciliation. <strong>DCAM Classes</strong> — exam preparation,
+            mock tests, and performance analysis.
+          </p>
+          <div>
+            <a
+              class="text-link"
+              href="https://github.com/AjayBhatnagar1712/Guru-vandan"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Guru Vandan <span aria-hidden="true">↗</span></a
+            ><a
+              class="text-link"
+              href="https://github.com/AjayBhatnagar1712/Ajay-Projects/tree/main/DCAM/studio"
+              target="_blank"
+              rel="noopener noreferrer"
+              >DCAM source <span aria-hidden="true">↗</span></a
+            >
+          </div>
+        </div>
+      </section>
 
-  <!-- About -->
-  <section id="about" class="fade-in">
-    <div class="container">
-      <h2>About Me</h2>
-      <p>
-        Data Scientist and ML Engineer with strong proficiency in Python, SQL, and modern ML/DL techniques.
-        Adept at building predictive models, NLP applications, and computer vision solutions.
-        Experienced in using tools like OpenCV, Streamlit, and TensorFlow to create real-world AI systems.
-        Hands-on with Docker (containerization, images, networks, running multi-container apps) and AWS EC2 (deploying applications).
-        Passionate about solving complex data problems and contributing to data-driven product innovation.
-      </p>
-    </div>
-  </section>
+      <section class="notes-section" aria-labelledby="notes-title">
+        <div class="container section">
+          <div class="section-heading compact">
+            <div>
+              <p class="eyebrow section-index">02 / UNDER THE HOOD</p>
+              <h2 id="notes-title">The details matter.</h2>
+            </div>
+            <p class="section-description">
+              A few decisions behind the interfaces. This is the part of
+              engineering I enjoy most.
+            </p>
+          </div>
+          <div class="engineering-notes">
+            <details id="washkrew-notes">
+              <summary>
+                <span class="note-number mono">01</span
+                ><span
+                  ><strong
+                    >Keep image processing behind a private boundary</strong
+                  ><small>WashKrew · Python service design</small></span
+                ><span class="details-icon" aria-hidden="true">+</span>
+              </summary>
+              <div class="note-content">
+                <p>
+                  WashKrew’s image checks run in a separate Python container
+                  using OpenCV and NumPy. The service validates payload size,
+                  bounds image dimensions, and serializes access to shared
+                  detector state. Cloud Run IAM limits invocation to the backend
+                  service identity.
+                </p>
+                <p>
+                  Checks are advisory: uncertain comparisons go to review.
+                  Request images and embeddings are not logged or persisted by
+                  the container. Keeping this boundary explicit makes the Python
+                  component easier to reason about and test.
+                </p>
+                <div class="note-flow mono">
+                  <span>AUTHORIZED BACKEND</span><b>→</b
+                  ><span>PRIVATE PYTHON SERVICE</span><b>→</b
+                  ><span>BOUNDED RESULT</span>
+                </div>
+              </div>
+            </details>
+            <details>
+              <summary>
+                <span class="note-number mono">02</span
+                ><span
+                  ><strong>Treat payment retries as normal behavior</strong
+                  ><small
+                    >WashKrew · Idempotency &amp; reconciliation</small
+                  ></span
+                ><span class="details-icon" aria-hidden="true">+</span>
+              </summary>
+              <div class="note-content">
+                <p>
+                  A successful payment and a successful database write are
+                  separate events. I used verified provider records, signed
+                  webhooks, stable operation identities, and transactional
+                  settlement so repeated notifications do not create repeated
+                  effects.
+                </p>
+                <p>
+                  Scheduled reconciliation recovers interrupted paths. Atomic
+                  reservations and assignment claims protect shared capacity
+                  when multiple requests arrive together.
+                </p>
+              </div>
+            </details>
+            <details id="rental-notes">
+              <summary>
+                <span class="note-number mono">03</span
+                ><span
+                  ><strong>Make interrupted collection safe to resume</strong
+                  ><small
+                    >Rental Desk · Ingestion &amp; data integrity</small
+                  ></span
+                ><span class="details-icon" aria-hidden="true">+</span>
+              </summary>
+              <div class="note-content">
+                <p>
+                  Collection runs in bounded batches and saves checkpoints.
+                  Transactional SHA-256 source identities, ingestion receipts,
+                  and leases protect against duplicate writes when a request is
+                  replayed or a worker resumes.
+                </p>
+                <p>
+                  Source records remain available for team review before
+                  promotion into the sales workflow. Acknowledged work and
+                  unfinished work are tracked separately so recovery does not
+                  depend on starting over.
+                </p>
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
 
-  <!-- Skills -->
-  <section id="skills" class="fade-in">
-    <div class="container">
-      <h2>Skills</h2>
-      <h4>Technical Skills</h4>
-      <ul>
-        <li>Python, Java, SQL, Data Science</li>
-        <li>Machine Learning, Deep Learning, NLP (CNN, RNN)</li>
-        <li>Computer Vision – OpenCV, TensorFlow, Streamlit</li>
-        <li>Docker – Containerization, custom images, networks, CI/CD basics</li>
-        <li>AWS – EC2, Cloud Deployment</li>
-      </ul>
-      <h4>Soft Skills</h4>
-      <ul>
-        <li>Problem Solving</li>
-        <li>Team Collaboration</li>
-        <li>Quick Learning</li>
-        <li>Communication</li>
-      </ul>
-    </div>
-  </section>
+      <section
+        class="section container"
+        id="experience"
+        aria-labelledby="experience-title"
+      >
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow section-index">03 / EXPERIENCE</p>
+            <h2 id="experience-title">
+              Building. Learning.<br /><span class="muted"
+                >Getting better.</span
+              >
+            </h2>
+          </div>
+          <p class="section-description">
+            Product development gives me ownership of the whole system. Quality
+            engineering teaches me where it can break.
+          </p>
+        </div>
+        <div class="timeline">
+          <article class="experience-row">
+            <div class="experience-date mono">
+              MAY 2026 — PRESENT<span class="current-label">CURRENT</span>
+            </div>
+            <div class="experience-content">
+              <h3>Wipro</h3>
+              <p class="experience-role">
+                Project Engineer · Quality Engineering &amp; Testing
+              </p>
+              <p>
+                Develop Playwright end-to-end automation for customer
+                onboarding, SIM activation, number portability, and order
+                lifecycles. Build reusable regression components and API
+                assertions for payment retries, session expiry, and cross-system
+                data integrity.
+              </p>
+              <div class="tags">
+                <span>Playwright</span><span>API testing</span
+                ><span>Cross-browser automation</span>
+              </div>
+            </div>
+          </article>
+          <article class="experience-row">
+            <div class="experience-date mono">AUG — DEC 2025</div>
+            <div class="experience-content">
+              <h3>ARCAP-REIT</h3>
+              <p class="experience-role">AI &amp; Cloud Engineering Trainee</p>
+              <p>
+                Developed Python machine-learning prototypes, from feature
+                engineering to model evaluation. Deployed applications with AWS
+                EC2, S3, Lambda, IAM, and CloudWatch.
+              </p>
+              <div class="tags">
+                <span>Python</span><span>AWS</span><span>Machine learning</span>
+              </div>
+            </div>
+          </article>
+          <article class="experience-row">
+            <div class="experience-date mono">JUL — AUG 2025</div>
+            <div class="experience-content">
+              <h3>Infosys</h3>
+              <p class="experience-role">
+                AI &amp; Machine Learning Intern · Virtual
+              </p>
+              <p>
+                Prepared training data, performed exploratory analysis, and
+                built and evaluated Python/scikit-learn models.
+              </p>
+              <div class="tags">
+                <span>Python</span><span>scikit-learn</span
+                ><span>Data analysis</span>
+              </div>
+            </div>
+          </article>
+          <article class="experience-row">
+            <div class="experience-date mono">MAR — MAY 2023</div>
+            <div class="experience-content">
+              <h3>Engineering Works</h3>
+              <p class="experience-role">Database Development Intern</p>
+              <p>
+                Designed relational schemas and SQL queries, configured
+                databases, and migrated company records with integrity
+                validation.
+              </p>
+              <div class="tags">
+                <span>SQL</span><span>Schema design</span
+                ><span>Data integrity</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
 
-  <!-- Projects -->
-  <section id="projects" class="fade-in">
-    <div class="container">
-      <h2>Projects</h2>
-      <ul>
-        <li><b>Gesture Recognition System:</b> Virtual mouse & eye-tracking control system using Python, OpenCV & MediaPipe. 85% accuracy.</li>
-        <li><b>Resume Screening Tool:</b> Streamlit-based resume parser with similarity scoring; reduced manual screening time by 60%.</li>
-        <li><b>Document Summarizer (NLP):</b> Real-time summarizer using extractive NLP; processes 500+ words in under 2 seconds.</li>
-        <li><b>Contour Detection (CV):</b> Detected tampered image areas using edge analysis in OpenCV (~90% accuracy).</li>
-        <li><b>Housing Price Prediction:</b> ML models (Random Forest, Linear Regression) with R² score of 0.87.</li>
-        <li><b>Card Fraud Detection:</b> Real-time anomaly detection for fraudulent transactions using unsupervised learning.</li>
-        <li><b>Sentiment Analysis:</b> Classified movie reviews using TF-IDF + Naive Bayes (85% accuracy).</li>
-        <li><b>Simple WebApp Deployment with Docker & AWS EC2:</b> Containerized a Flask + MySQL app, created custom Docker networks, deployed on AWS EC2. Experience with Docker images, containers, and security groups.</li>
-      </ul>
-    </div>
-  </section>
+      <section
+        class="skills-section"
+        id="skills"
+        aria-labelledby="skills-title"
+      >
+        <div class="container section">
+          <div class="section-heading compact">
+            <div>
+              <p class="eyebrow section-index">04 / TOOLKIT</p>
+              <h2 id="skills-title">
+                Python at the core.<br /><span class="muted"
+                  >Engineering around it.</span
+                >
+              </h2>
+            </div>
+            <p class="section-description">
+              Tools I’ve used to build services, work with data, and ship with
+              confidence.
+            </p>
+          </div>
+          <div class="skills-grid">
+            <div class="skill-group">
+              <span class="skill-symbol mono" aria-hidden="true">{ }</span>
+              <h3>Python &amp; applied AI</h3>
+              <p>
+                Python · NumPy · scikit-learn · OpenCV · MediaPipe · Streamlit ·
+                LangChain · Transformers · FAISS · ChromaDB
+              </p>
+            </div>
+            <div class="skill-group">
+              <span class="skill-symbol mono" aria-hidden="true">≋</span>
+              <h3>Backend &amp; data</h3>
+              <p>
+                API design · SQL · Relational schemas · Firestore ·
+                Authentication · Database transactions · Idempotency ·
+                Concurrency
+              </p>
+            </div>
+            <div class="skill-group">
+              <span class="skill-symbol mono" aria-hidden="true">↗</span>
+              <h3>Cloud &amp; delivery</h3>
+              <p>
+                Docker · AWS EC2, S3, Lambda, IAM &amp; CloudWatch · Cloud Run ·
+                GitHub Actions · Git · Linux
+              </p>
+            </div>
+            <div class="skill-group">
+              <span class="skill-symbol mono" aria-hidden="true">✓</span>
+              <h3>Quality &amp; fundamentals</h3>
+              <p>
+                Data structures &amp; algorithms · OOP · API testing ·
+                Playwright · Cross-browser automation · Regression testing
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
 
-  <!-- Education & Certifications -->
-  <section id="education" class="fade-in">
-    <div class="container">
-      <h2>Education & Certifications</h2>
-      <p><b>B.Tech in Computer Science and Engineering</b><br>Noida Institute of Engineering and Technology, Greater Noida, India (Nov 2021 – Jun 2025)</p>
-      <h4>Certifications</h4>
-      <ul>
-        <li>IBM (Coursera) – Data Analysis, Machine Learning, Deep Learning with Keras</li>
-        <li>Infosys Springboard – Deep Learning for Developers</li>
-        <li>Coursera – Java Programming, OOP, Data Structures</li>
-        <li>DSA Toolbox – Linked Lists, Trees, Problem Solving</li>
-      </ul>
-    </div>
-  </section>
+      <section
+        class="section container"
+        id="about"
+        aria-labelledby="about-title"
+      >
+        <div class="about-grid">
+          <div class="portrait-wrap">
+            <img
+              src="assets/img/me.jpg"
+              alt="Ajay Bhatnagar standing beside a waterfall"
+              width="960"
+              height="1280"
+              loading="lazy"
+            />
+            <div class="portrait-caption mono">
+              <span>AJAY BHATNAGAR</span><span>ALWAYS CURIOUS ↗</span>
+            </div>
+          </div>
+          <div class="about-copy">
+            <p class="eyebrow section-index">05 / A LITTLE ABOUT ME</p>
+            <h2 id="about-title">
+              Curiosity starts it.<br /><span class="muted"
+                >Ownership finishes it.</span
+              >
+            </h2>
+            <p>
+              I’m a Computer Science graduate who enjoys turning an idea into
+              something people can use. My work spans Python applications,
+              backend workflows, cloud deployment, and the testing that connects
+              them.
+            </p>
+            <p>
+              I like working through the less visible problems: what happens
+              when a request arrives twice, a payment notification is delayed,
+              or a field worker goes offline. Building for those moments has
+              shaped how I write software.
+            </p>
+            <div class="education">
+              <span class="mono">EDUCATION / 2021–2025</span
+              ><strong>B.Tech in Computer Science</strong>
+              <p>Noida Institute of Engineering &amp; Technology</p>
+            </div>
+            <div class="achievement-grid">
+              <div>
+                <strong>500+</strong
+                ><span
+                  >Coding problems solved across LeetCode, GeeksforGeeks &amp;
+                  Striver</span
+                >
+              </div>
+              <div>
+                <strong>3 hackathons</strong
+                ><span>Organized as President of Ekume Club</span>
+              </div>
+            </div>
+            <a
+              class="text-link"
+              href="https://leetcode.com/u/m8WpJg0cYj/"
+              target="_blank"
+              rel="noopener noreferrer"
+              >My problem-solving practice <span aria-hidden="true">↗</span></a
+            >
+          </div>
+        </div>
+      </section>
 
-  <!-- Achievements -->
-  <section id="achievements" class="fade-in">
-    <div class="container">
-      <h2>Leadership & Achievements</h2>
-      <ul>
-        <li>Vice-President & Founder, Ekume Club – Organized tech events and hackathons</li>
-        <li>Head Coordinator, JettSetters Club – Managed tours and photo walks</li>
-        <li>Karate Medalist – National & State-level awards (Fight & Kata)</li>
-      </ul>
-    </div>
-  </section>
-
-  <!-- Contact -->
-  <section id="contact" class="fade-in">
-    <div class="container text-center">
-      <h2>Contact</h2>
-      <p><i class="fa-solid fa-envelope"></i> ajaybhatnagar1712@gmail.com</p>
-      <p><i class="fa-solid fa-phone"></i> +91-8860692661</p>
-      <p>
-        <a href="https://www.linkedin.com/in/ajay-bhatnagar-a17058257" target="_blank" class="btn btn-custom m-2"><i class="fab fa-linkedin"></i> LinkedIn</a>
-        <a href="https://github.com/AjayBhatnagar1712" target="_blank" class="btn btn-custom m-2"><i class="fab fa-github"></i> GitHub</a>
-      </p>
-    </div>
-  </section>
-
-  <!-- Footer -->
-  <footer>
-    <p>© 2025 Ajay Bhatnagar | Built with ❤️ using GitHub Pages</p>
-  </footer>
-
-  <!-- Scripts -->
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
-  <script>
-    // Fade-in on scroll
-    const faders = document.querySelectorAll('.fade-in');
-    const appearOptions = { threshold: 0.2 };
-
-    const appearOnScroll = new IntersectionObserver(function (entries, observer) {
-      entries.forEach(entry => {
-        if (!entry.isIntersecting) return;
-        entry.target.classList.add('visible');
-        observer.unobserve(entry.target);
-      });
-    }, appearOptions);
-
-    faders.forEach(fader => { appearOnScroll.observe(fader); });
-  </script>
-
-</body>
+      <section
+        class="contact-section"
+        id="contact"
+        aria-labelledby="contact-title"
+      >
+        <div class="container">
+          <div class="contact-top">
+            <p class="eyebrow">
+              <span class="status-dot" aria-hidden="true"></span> LET’S BUILD
+              SOMETHING USEFUL
+            </p>
+            <span class="mono">06 / GET IN TOUCH</span>
+          </div>
+          <h2 id="contact-title">
+            Your next engineer.<br /><span>Let’s talk.</span>
+          </h2>
+          <p class="contact-intro">
+            I’m interested in SDE 1 and Python/backend engineering
+            opportunities. If your team values product ownership and reliable
+            software, I’d love to hear from you.
+          </p>
+          <div class="contact-actions">
+            <a
+              class="button button-primary"
+              href="mailto:ajaybhatnagar1712@gmail.com"
+              >Email me <span aria-hidden="true">↗</span></a
+            ><a class="contact-email" href="mailto:ajaybhatnagar1712@gmail.com"
+              >ajaybhatnagar1712@gmail.com</a
+            ><button
+              class="copy-email"
+              type="button"
+              hidden
+              aria-label="Copy email address"
+              title="Copy email address"
+            >
+              Copy</button
+            ><span
+              class="copy-status sr-only"
+              role="status"
+              aria-live="polite"
+            ></span>
+          </div>
+          <div class="contact-bottom">
+            <div>
+              <a
+                href="https://github.com/AjayBhatnagar1712"
+                target="_blank"
+                rel="noopener noreferrer"
+                >GitHub ↗</a
+              ><a
+                href="https://www.linkedin.com/in/ajay-bhatnagar-a17058257"
+                target="_blank"
+                rel="noopener noreferrer"
+                >LinkedIn ↗</a
+              ><a
+                href="assets/resume/Ajay_Bhatnagar_Resume.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                >View résumé ↗</a
+              >
+            </div>
+            <a href="#home">Back to top ↑</a>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer container">
+      <a class="wordmark" href="#home" aria-label="Back to home"
+        >ab<span class="accent">.</span></a
+      >
+      <p>© <span id="year">2026</span> Ajay Bhatnagar</p>
+      <p class="mono">THOUGHTFULLY BUILT. CONTINUOUSLY IMPROVED.</p>
+    </footer>
+  </body>
 </html>
